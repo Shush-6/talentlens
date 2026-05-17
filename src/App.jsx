@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 
-const STORAGE_KEY = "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";
+
 
 const SKILL_CATEGORIES = {
   Frontend: ["React", "Vue", "Angular", "HTML", "CSS", "JavaScript", "TypeScript", "Next.js", "Tailwind"],
